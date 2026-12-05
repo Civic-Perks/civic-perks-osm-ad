@@ -1,0 +1,25 @@
+{
+ "schema": "civic-perks.osm-places/country/1/index",
+ "country": {
+  "iso": "AD",
+  "name": "Andorra"
+ },
+ "at": "2026-12-05T03:04:40Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 1712,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 1712,
+   "bytes": 132386
+  }
+ ],
+ "bytes": 132386,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "repository": "civic-perks-osm-ad",
+ "repositoryOf": 1,
+ "repositoryIndex": 1
+}
