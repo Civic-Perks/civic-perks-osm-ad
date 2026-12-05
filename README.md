@@ -1,12 +1,13 @@
-# Andorra — OpenStreetMap places
+# Andorra — OpenStreetMap places and cities
 
-The named places of **Andorra** (AD), cut so a map can read
-one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id, the point, the
-name and the one tag pair that draws the place's icon.
+The named places and the cities of **Andorra** (AD), cut so
+a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
+the point, the name and the tag pair that draws it.
 
 - 1,712 places in 1 part(s) of this repository
+- 180 cities, towns, villages and hamlets in 1 file(s) under `cities/`
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
 `index.json` lists every part with its count and size. The dataset is built from the
-Geofabrik extract of the country by `mirror/country_jobs/` in the Civic Perks repository.
+country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks repository.
